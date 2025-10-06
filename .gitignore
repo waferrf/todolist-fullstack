@@ -1,0 +1,35 @@
+# Dépendances Node (Frontend)
+/frontend/node_modules/
+/frontend/.env
+/frontend/build/
+/frontend/.DS_Store
+/frontend/npm-debug.log*
+
+# Dépendances Go (Backend)
+/backend/.env
+/backend/*.exe
+/backend/*.exe~
+/backend/*.dll
+/backend/*.so
+/backend/*.dylib
+
+# DB Docker (Données Persistantes)
+postgres_data/
+*.log
+
+# IDE/VS Code
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
