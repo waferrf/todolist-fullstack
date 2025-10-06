@@ -67,7 +67,7 @@ function App() {
 
   return (
     <div className="App">
-      <h1>Ma Todo App</h1>
+      <h1>To-Do List</h1>
       <AddTodo onAddTodo={addTodo} />
       <TodoList 
         todos={todos} 
