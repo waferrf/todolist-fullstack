@@ -156,26 +156,4 @@ cd frontend
 npm test
 ```
 
-## 📊 Capture d'écran
 
-![TodoList Interface](https://via.placeholder.com/600x400?text=TodoList+Interface)
-
-## 🤝 Contribution
-
-1. Forkez le projet
-2. Créez une branche (`git checkout -b feature/nouvelle-fonctionnalite`)
-3. Committez vos changements (`git commit -m 'Ajouter nouvelle fonctionnalité'`)
-4. Poussez vers la branche (`git push origin feature/nouvelle-fonctionnalite`)
-5. Ouvrez une Pull Request
-
-## 📝 Licence
-
-Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
-
-## 👨‍💻 Auteur
-
-**Wafae** - [waferrf](https://github.com/waferrf)
-
----
-
-⭐ N'hésitez pas à donner une étoile si ce projet vous a aidé !
